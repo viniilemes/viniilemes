@@ -1,30 +1,41 @@
-# 👨🏾‍💻 Vinícius Lemes dos Santos
+# Vinícius Lemes dos Santos
 
-**`Desenvolvedor Full Stack | Data Analysis`**
+**Desenvolvimento backend | APIs e integrações | Dados e automação**
 
-Me chamo Vinícius Lemes dos Santos, tenho 27 anos e sou de Jacareí, SP. Atualmente, estou no 4º semestre de Desenvolvimento de Software Multiplataforma na FATEC. Minha trajetória anterior em logística e gestão de tráfego me deu uma base sólida em estratégia e resolução de problemas, que hoje aplico no desenvolvimento de software.
+Olá! Sou estudante de Desenvolvimento de Software Multiplataforma na FATEC Jacareí e técnico em Logística pela ETEC. Moro em Jacareí/SP e busco minha primeira oportunidade efetiva como desenvolvedor júnior, com foco em backend, desenvolvimento de sistemas e integrações.
 
-Atualmente, trabalho com análise de dados e automação industrial, trazendo uma forte visão analítica para a tecnologia. Meu foco principal de desenvolvimento abrange o ecossistema **JavaScript/TypeScript (Node.js e React)**, conteinerização com **Docker** e bancos de dados relacionais (**PostgreSQL**). 
+## Sobre mim
 
-Gosto de construir soluções que unem software e hardware para gerar impacto real. Entre as minhas construções estão o **NexDose**, uma solução health-tech IoT integrando ESP32 e React Native, e o **SkyHawk**, uma aplicação web desenvolvida para a visualização de dados ambientais do programa Queimadas do INPE. Além da tecnologia, dedico tempo ao aprimoramento contínuo do meu inglês voltado para comunicação profissional.
+Minha experiência profissional em estágio de dados e automação industrial envolve aplicações corporativas, análise de dados, levantamento de requisitos, documentação e suporte a usuários. A formação em Logística complementa minha visão de processos e sistemas empresariais.
 
-🚀 **Objetivo:** Busco minha primeira oportunidade como Desenvolvedor Júnior, onde eu possa agregar valor unindo minha criatividade, lógica e visão de dados na construção de sistemas eficientes e inovadores.
+Nos projetos acadêmicos e de portfólio, exploro APIs REST, bancos de dados, aplicações web e mobile, integração entre sistemas e boas práticas de desenvolvimento. Estou aprofundando Java e Spring Boot, sem deixar de evoluir no ecossistema JavaScript/TypeScript.
 
+## Tecnologias
 
+- **Backend e APIs:** JavaScript, TypeScript, Node.js, Express, NestJS, Python, HTTP e REST.
+- **Banco de dados e ferramentas:** SQL, PostgreSQL, Git/GitHub, Docker e Redis (projetos).
+- **Web e mobile:** React, React Native/Expo, HTML e CSS.
+- **Experiência em dados e automação:** Power Platform, SharePoint, Power BI, Excel, Power Query e SQL.
+- **Em estudo:** Java, Spring Boot, arquitetura de software, testes e inglês técnico.
 
-### 🤖 Linguagens e Tecnologias
+## Projetos selecionados
 
-<img align="left" alt="HTML" title="HTML" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
-<img align="left" alt="CSS" title="CSS" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
-<img align="left" alt="JavaScript" title="JavaScript" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
-<img align="left" alt="TypeScript" title="TypeScript" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" />
-<img align="left" alt="NodeJS" title="NodeJS" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" />
-<img align="left" alt="React" title="React" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" />
-<img align="left" alt="Python" title="Python" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
-<img align="left" alt="PostgreSQL" title="PostgreSQL" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" />
-<img align="left" alt="Docker" title="Docker" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" />
-<img align="left" alt="Git" title="Git" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
+### Backend e integrações
 
-<br/>
-<br/>
+- **[Webhook Hub](https://github.com/viniilemes/webhook-hub)** — projeto de portfólio com Node.js, Express, PostgreSQL e Redis. Explora publicação de eventos, fila de entregas, assinatura HMAC e retentativas com backoff.
+- **[API Multi-Tenant](https://github.com/viniilemes/api-multi-tenant-acesso-rigido)** — projeto de portfólio em NestJS, TypeScript e PostgreSQL para um cenário logístico, com autenticação JWT, permissões por perfil e isolamento de dados por tenant.
+- **[Teste em Java](https://github.com/viniilemes/teste-inflex)** — exercício de fundamentos de Java, orientação a objetos, coleções e processamento de registros.
 
+### Projetos acadêmicos em equipe
+
+- **[SkyHawk](https://github.com/hallwaytechgrupo/SkyHawk)** — aplicação de visualização e comparação de dados de satélite, desenvolvida com HallwayTech em contexto acadêmico com o INPE. Atuei como Scrum Master e contribuí com documentação, planejamento e [configuração de testes](https://github.com/viniilemes/SkyHawk/commit/1fcd9cf8f7).
+- **[NexDose](https://github.com/hallwaytechgrupo/NexDose/tree/subir-incrementacoes-locais)** — protótipo acadêmico de acompanhamento de medicamentos, com backend, aplicativo mobile e integração IoT. Contribuí com documentação, [Docker](https://github.com/hallwaytechgrupo/NexDose/commit/f50851f5ca) e [agendamento no backend](https://github.com/hallwaytechgrupo/NexDose/commit/dcba1c725f).
+- **[LogiPredict AI](https://github.com/hallwaytechgrupo/LogiPredictAI)** — projeto acadêmico para análise de processos logísticos. Minha [contribuição](https://github.com/hallwaytechgrupo/LogiPredictAI/commit/8d2a9ce4fa) inclui status de pedidos, alterações de API, migrações e testes.
+
+## Formação e contato
+
+- Tecnólogo em Desenvolvimento de Software Multiplataforma — FATEC Jacareí (em andamento).
+- Técnico em Logística — ETEC.
+- [LinkedIn](https://www.linkedin.com/in/vinicius-lemes-dev) | [Portfólio acadêmico](https://fatec-jacarei-dsm-portfolio.github.io/ra2581392423039)
+
+Aberto a oportunidades de desenvolvimento backend, full stack, sistemas, APIs e integrações. Valorizo aprendizado contínuo, comunicação e colaboração.
