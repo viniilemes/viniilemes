@@ -38,7 +38,7 @@ Nos projetos acadêmicos e de portfólio, exploro APIs REST, bancos de dados, ap
 
 - Tecnólogo em Desenvolvimento de Software Multiplataforma — FATEC Jacareí (em andamento).
 - Técnico em Logística — ETEC.
-- E-mail: [vi.lemes86l@gmail.com](mailto:vi.lemes86l@gmail.com)
-- [LinkedIn](https://www.linkedin.com/in/vinicius-lemes-dev) | [Portfólio acadêmico](https://fatec-jacarei-dsm-portfolio.github.io/ra2581392423039)
+- E-mail: [vi.lemes86@gmail.com](mailto:vi.lemes86@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/vinicius-lemes-dev) | [Portfólio profissional](https://viniilemes.github.io/portfolio-vinicius-dev/)
 
 Aberto a oportunidades de desenvolvimento backend, full stack, sistemas, APIs e integrações. Valorizo aprendizado contínuo, comunicação e colaboração.
