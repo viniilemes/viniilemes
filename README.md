@@ -4,6 +4,8 @@
 
 Olá! Sou estudante de Desenvolvimento de Software Multiplataforma na FATEC Jacareí e técnico em Logística pela ETEC. Moro em Jacareí/SP e busco minha primeira oportunidade efetiva como desenvolvedor júnior, com foco em backend, desenvolvimento de sistemas e integrações.
 
+**[Conheça meu portfólio: projetos, experiência e contato ↗](https://viniilemes.github.io/portfolio-vinicius-dev/)**
+
 ## Sobre mim
 
 Minha experiência profissional em estágio de dados e automação industrial envolve aplicações corporativas, análise de dados, levantamento de requisitos, documentação e suporte a usuários. A formação em Logística complementa minha visão de processos e sistemas empresariais.
